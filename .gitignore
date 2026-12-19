@@ -1,0 +1,23 @@
+# Dependências e saídas de compilação
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+src-tauri/target/
+src-tauri/gen/android/app/build/
+src-tauri/gen/android/.gradle/
+.kotlin/
+src-tauri/gen/schemas/
+
+# Capturas geradas por `npm run screens` (as do README ficam em docs/img/)
+screens/
+
+# Chave de assinatura do APK e a senha dela: nunca no repositório
+*.jks
+*.keystore
+keystore.properties
+
+# Rascunhos locais (pasta de trabalho e documentos de planejamento)
+.superpowers/
+docs/superpowers/
+
+*.log
